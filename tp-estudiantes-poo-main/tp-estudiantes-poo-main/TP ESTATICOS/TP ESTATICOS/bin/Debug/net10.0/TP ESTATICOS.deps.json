@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TP ESTATICOS/1.0.0": {
+        "dependencies": {
+          "ESTUDIANTES": "1.0.0"
+        },
+        "runtime": {
+          "TP ESTATICOS.dll": {}
+        }
+      },
+      "ESTUDIANTES/1.0.0": {
+        "runtime": {
+          "ESTUDIANTES.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TP ESTATICOS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ESTUDIANTES/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

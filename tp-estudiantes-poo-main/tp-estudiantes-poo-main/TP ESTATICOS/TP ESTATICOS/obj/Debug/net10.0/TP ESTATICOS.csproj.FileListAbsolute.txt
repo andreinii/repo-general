@@ -1,0 +1,18 @@
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\TP ESTATICOS.exe
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\TP ESTATICOS.deps.json
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\TP ESTATICOS.runtimeconfig.json
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\TP ESTATICOS.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\TP ESTATICOS.pdb
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\ESTUDIANTES.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\bin\Debug\net10.0\ESTUDIANTES.pdb
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.csproj.AssemblyReference.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.AssemblyInfoInputs.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.AssemblyInfo.cs
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.csproj.CoreCompileInputs.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTAT.EE53DEED.Up2Date
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\refint\TP ESTATICOS.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.pdb
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\TP ESTATICOS.genruntimeconfig.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\TP ESTATICOS\obj\Debug\net10.0\ref\TP ESTATICOS.dll

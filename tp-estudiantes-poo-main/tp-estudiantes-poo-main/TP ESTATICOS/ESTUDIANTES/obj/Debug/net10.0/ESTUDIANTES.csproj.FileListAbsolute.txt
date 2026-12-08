@@ -1,0 +1,11 @@
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\bin\Debug\net10.0\ESTUDIANTES.deps.json
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\bin\Debug\net10.0\ESTUDIANTES.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\bin\Debug\net10.0\ESTUDIANTES.pdb
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.AssemblyInfoInputs.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.AssemblyInfo.cs
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.csproj.CoreCompileInputs.cache
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\refint\ESTUDIANTES.dll
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ESTUDIANTES.pdb
+C:\Users\crist\Desktop\putavida\TP ESTATICOS\ESTUDIANTES\obj\Debug\net10.0\ref\ESTUDIANTES.dll
