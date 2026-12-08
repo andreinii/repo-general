@@ -1,0 +1,22 @@
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\ui.exe
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\ui.deps.json
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\ui.runtimeconfig.json
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\ui.dll
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\ui.pdb
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\central telefonica.dll
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\bin\Debug\net10.0-windows\central telefonica.pdb
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.csproj.AssemblyReference.cache
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.FrmLlamador.resources
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.FrmMenu.resources
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.csproj.GenerateResource.cache
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.AssemblyInfoInputs.cache
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.AssemblyInfo.cs
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.csproj.CoreCompileInputs.cache
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.csproj.Up2Date
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.dll
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\refint\ui.dll
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.pdb
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.genruntimeconfig.cache
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ref\ui.dll
+C:\Users\crist\Desktop\putavida\centralita 3 EXPLICADA  QUE SE VA A HACER 4- copia\ui\obj\Debug\net10.0-windows\ui.FrmMostrar.resources

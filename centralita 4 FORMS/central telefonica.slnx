@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="central telefonica/central telefonica.csproj" />
+  <Project Path="test/test.csproj" Id="6bd7c1bc-6ce2-4772-9b20-0f6885c2042f" />
+  <Project Path="ui/ui.csproj" Id="b447be08-50e1-4461-9265-ab473f694111" />
+</Solution>
